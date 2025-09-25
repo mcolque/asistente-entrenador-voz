@@ -33,7 +33,7 @@ Este proyecto es un asistente virtual por voz que guía al usuario en la realiza
 ### 1. Clonar el repositorio
 
 
-git clone https://github.com/tuUsuario/tuRepositorio.git
+git clone https://github.com/mcolque/asistente-entrenador-voz.git
 cd tuRepositorio
 
 
@@ -51,5 +51,5 @@ pip install -r requirements.txt
 ### 5. Ejecutar el asistente
 python asistente-entrenador-voz.py
 
-### 6. Desactivar entorno (cuando termines)
+### 6. Desactivar entorno
 deactivate
